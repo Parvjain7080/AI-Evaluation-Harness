@@ -1,0 +1,9 @@
+# Used by the root docker-compose.yml (profile "monitoring"): Prometheus reaches the API by its service name.
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: evalharness
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["api:8000"]

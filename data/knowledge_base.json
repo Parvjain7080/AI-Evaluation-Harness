@@ -1,0 +1,138 @@
+[
+  {
+    "doc_id": "doc_001",
+    "text": "Python was created by Guido van Rossum and first released in 1991. It emphasizes code readability and uses indentation to define code blocks."
+  },
+  {
+    "doc_id": "doc_002",
+    "text": "FastAPI is a Python web framework built on Starlette and Pydantic. It generates interactive OpenAPI documentation automatically and serves Swagger UI at the /docs path."
+  },
+  {
+    "doc_id": "doc_003",
+    "text": "SQLite is a serverless, self-contained SQL database engine. The whole database is stored in a single file on disk, and the source code is in the public domain."
+  },
+  {
+    "doc_id": "doc_004",
+    "text": "Docker packages an application and its dependencies into a container. Unlike virtual machines, containers share the host operating system kernel, which makes them lighter. A Dockerfile describes how an image is built."
+  },
+  {
+    "doc_id": "doc_005",
+    "text": "Git is a distributed version control system created by Linus Torvalds in 2005 to manage development of the Linux kernel."
+  },
+  {
+    "doc_id": "doc_006",
+    "text": "Retrieval-Augmented Generation (RAG) retrieves relevant documents for a question and passes them to a language model as context. This grounds the answer in source material and reduces hallucinations."
+  },
+  {
+    "doc_id": "doc_007",
+    "text": "Text embeddings are numerical vectors that represent the meaning of text. Texts with similar meaning end up close together in vector space, and cosine similarity is a common way to compare them."
+  },
+  {
+    "doc_id": "doc_008",
+    "text": "When documents are split into chunks for retrieval, chunks of roughly 200 to 500 tokens are typical. Adding a small overlap between neighbouring chunks keeps information that crosses a boundary from being lost."
+  },
+  {
+    "doc_id": "doc_009",
+    "text": "A vector database stores embeddings and supports approximate nearest neighbour search. FAISS, Chroma and Qdrant are common examples."
+  },
+  {
+    "doc_id": "doc_010",
+    "text": "Ollama runs large language models locally on a personal computer. It exposes a REST API on port 11434 by default."
+  },
+  {
+    "doc_id": "doc_011",
+    "text": "The transformer architecture was introduced in the 2017 paper 'Attention Is All You Need'. Its central mechanism is self-attention, which lets each token weigh every other token in the sequence."
+  },
+  {
+    "doc_id": "doc_012",
+    "text": "Mount Everest is the highest mountain above sea level at 8,849 metres (29,032 feet). It sits on the border between Nepal and Tibet."
+  },
+  {
+    "doc_id": "doc_013",
+    "text": "Photosynthesis is the process by which plants use sunlight, water and carbon dioxide to make glucose. Oxygen is released as a by-product, and the process takes place in the chloroplasts."
+  },
+  {
+    "doc_id": "doc_014",
+    "text": "The water cycle consists of evaporation, condensation and precipitation. Heat from the sun drives evaporation, and water vapour cools and condenses into droplets that form clouds."
+  },
+  {
+    "doc_id": "doc_015",
+    "text": "The human heart has four chambers: two atria and two ventricles. At rest it pumps roughly five litres of blood per minute."
+  },
+  {
+    "doc_id": "doc_016",
+    "text": "DNA has a double helix structure, described by James Watson and Francis Crick in 1953. It encodes information using four bases: adenine, thymine, guanine and cytosine."
+  },
+  {
+    "doc_id": "doc_017",
+    "text": "Light travels through a vacuum at about 299,792 kilometres per second, which is roughly 300,000 km/s."
+  },
+  {
+    "doc_id": "doc_018",
+    "text": "Apollo 11 landed on the Moon on 20 July 1969. Neil Armstrong was the first person to walk on the lunar surface, followed by Buzz Aldrin."
+  },
+  {
+    "doc_id": "doc_019",
+    "text": "India became independent from British rule on 15 August 1947. Jawaharlal Nehru became the first Prime Minister of independent India."
+  },
+  {
+    "doc_id": "doc_020",
+    "text": "The Taj Mahal is in Agra. The Mughal emperor Shah Jahan commissioned it as a tomb for his wife Mumtaz Mahal, and it was completed around 1653."
+  },
+  {
+    "doc_id": "doc_021",
+    "text": "The Constitution of India was adopted on 26 November 1949 and came into effect on 26 January 1950. The drafting committee was chaired by B. R. Ambedkar."
+  },
+  {
+    "doc_id": "doc_022",
+    "text": "Chandrayaan-3 landed near the lunar south pole on 23 August 2023. India became the fourth country to land on the Moon and the first to land near the south pole."
+  },
+  {
+    "doc_id": "doc_023",
+    "text": "Machine learning is commonly divided into supervised learning, which uses labelled data, unsupervised learning, which finds structure in unlabelled data, and reinforcement learning, where an agent learns from rewards."
+  },
+  {
+    "doc_id": "doc_024",
+    "text": "Overfitting happens when a model performs well on its training data but poorly on unseen data. Regularisation, more training data and early stopping all help reduce it."
+  },
+  {
+    "doc_id": "doc_025",
+    "text": "Precision is the fraction of predicted positives that are actually correct. Recall is the fraction of actual positives that the model finds."
+  },
+  {
+    "doc_id": "doc_026",
+    "text": "Gradient descent trains a model by repeatedly adjusting its parameters in the direction that reduces the loss. The learning rate controls the size of each step."
+  },
+  {
+    "doc_id": "doc_027",
+    "text": "In REST APIs, GET reads a resource, POST creates one, PUT replaces one and DELETE removes one."
+  },
+  {
+    "doc_id": "doc_028",
+    "text": "HTTP status 200 means OK, 404 means Not Found, 401 means Unauthorized and 500 means Internal Server Error."
+  },
+  {
+    "doc_id": "doc_029",
+    "text": "Prometheus is an open-source monitoring system. It uses a pull model: it scrapes metrics from the /metrics endpoint of each target and stores them as time series."
+  },
+  {
+    "doc_id": "doc_030",
+    "text": "GitHub Actions workflows are written in YAML and stored in the .github/workflows directory. They run in response to events such as push and pull_request."
+  },
+  {
+    "doc_id": "doc_031",
+    "text": "Pytest discovers tests in files named test_*.py. Fixtures, defined with the @pytest.fixture decorator, provide reusable setup for tests."
+  },
+  {
+    "doc_id": "doc_032",
+    "text": "Streamlit turns Python scripts into web apps. The script is re-run from top to bottom every time the user interacts with a widget."
+  },
+  {
+    "doc_id": "doc_033",
+    "text": "SQLAlchemy is a Python ORM that maps classes to database tables. A Session manages transactions and tracks changes to objects."
+  },
+  {
+    "doc_id": "doc_034",
+    "text": "Pydantic validates data using Python type hints. When input does not match the declared types it raises a ValidationError."
+  }
+]

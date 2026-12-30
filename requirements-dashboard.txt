@@ -1,0 +1,5 @@
+# The Streamlit dashboard. It talks to the API over HTTP, so it needs nothing else from the backend.
+# Install with:  pip install -r requirements-dashboard.txt
+-r requirements.txt
+
+streamlit==1.68.0

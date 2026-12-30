@@ -1,0 +1,7 @@
+apiVersion: 1
+providers:
+  - name: evaluation-harness
+    folder: AI Evaluation Harness
+    type: file
+    options:
+      path: /var/lib/grafana/dashboards

@@ -1,0 +1,4 @@
+# "ollama" is the label you give your own runner (see the README); actionlint can't know it.
+self-hosted-runner:
+  labels:
+    - ollama

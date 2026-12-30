@@ -1,0 +1,15 @@
+{
+  "min_overall_score": 0.40,
+  "min_pass_rate": 0.35,
+  "min_scores": {"retrieval_quality": 0.90},
+  "max_error_rate": 0.0,
+  "max_overall_drop": 0.02,
+  "max_score_drop": 0.05,
+  "max_pass_rate_drop": 0.05,
+  "max_latency_increase_pct": 100,
+  "min_latency_delta_ms": 200,
+  "max_token_increase_pct": 25,
+  "max_cost_increase_pct": null,
+  "max_regressed_cases": 3,
+  "require_same_metrics": true
+}

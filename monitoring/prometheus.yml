@@ -1,0 +1,10 @@
+# Scrapes the evaluation harness API. The target below is for Prometheus running in Docker while the
+# API runs on your machine. If you run Prometheus directly on the same machine, use "localhost:8000".
+global:
+  scrape_interval: 5s
+
+scrape_configs:
+  - job_name: evalharness
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["host.docker.internal:8000"]

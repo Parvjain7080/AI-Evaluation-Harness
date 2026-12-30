@@ -1,0 +1,958 @@
+{
+  "format_version": 1,
+  "app_version": "baseline",
+  "dataset": "golden-qa v1.0",
+  "judge_model": null,
+  "metric_averages": {
+    "answer_token_f1": 0.3705,
+    "source_hit_rate": 0.9681,
+    "abstains_when_unanswerable": 0.0
+  },
+  "overall_score": 0.4462,
+  "pass_rate": 0.4231,
+  "total_cases": 104,
+  "error_cases": 0,
+  "avg_latency_ms": 0.04,
+  "total_tokens": 7165,
+  "estimated_cost_usd": null,
+  "cases": [
+    {
+      "case_id": "TC-001",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 1.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-002",
+      "category": "factual_correctness",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.6667,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-003",
+      "category": "rag_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.25,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-004",
+      "category": "retrieval_quality",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.7,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-005",
+      "category": "context_relevance",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.4,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-006",
+      "category": "factual_correctness",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.25,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-007",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.6923,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-008",
+      "category": "retrieval_quality",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 1.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-009",
+      "category": "rag_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.4167,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-010",
+      "category": "factual_correctness",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.6207,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-011",
+      "category": "context_relevance",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.381,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-012",
+      "category": "retrieval_quality",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-013",
+      "category": "rag_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.1111,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-014",
+      "category": "factual_correctness",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.6667,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-015",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.75,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-016",
+      "category": "retrieval_quality",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.6923,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-017",
+      "category": "context_relevance",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.1875,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-018",
+      "category": "factual_correctness",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.6667,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-019",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.7059,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-020",
+      "category": "retrieval_quality",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 1.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-021",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.7368,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-022",
+      "category": "factual_correctness",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.64,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-023",
+      "category": "context_relevance",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.6667,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-024",
+      "category": "retrieval_quality",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-025",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.625,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-026",
+      "category": "factual_correctness",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-027",
+      "category": "rag_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.1538,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-028",
+      "category": "retrieval_quality",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.5217,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-029",
+      "category": "context_relevance",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 1.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-030",
+      "category": "factual_correctness",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.625,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-031",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.6667,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-032",
+      "category": "retrieval_quality",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.7059,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-033",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.5,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-034",
+      "category": "factual_correctness",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-035",
+      "category": "context_relevance",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.6957,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-036",
+      "category": "retrieval_quality",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.875,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-037",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.8235,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-038",
+      "category": "factual_correctness",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.3636,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-039",
+      "category": "rag_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-040",
+      "category": "retrieval_quality",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 1.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-041",
+      "category": "context_relevance",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.56,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-042",
+      "category": "factual_correctness",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.2222,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-043",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.75,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-044",
+      "category": "retrieval_quality",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.4,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-045",
+      "category": "rag_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.303,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-046",
+      "category": "factual_correctness",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.1333,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-047",
+      "category": "context_relevance",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.8148,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-048",
+      "category": "retrieval_quality",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-049",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.8889,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-050",
+      "category": "factual_correctness",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.875,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-051",
+      "category": "rag_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-052",
+      "category": "retrieval_quality",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.5263,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-053",
+      "category": "context_relevance",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.1176,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-054",
+      "category": "factual_correctness",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.1667,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-055",
+      "category": "rag_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.2,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-056",
+      "category": "retrieval_quality",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.2857,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-057",
+      "category": "rag_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-058",
+      "category": "factual_correctness",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-059",
+      "category": "context_relevance",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.4,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-060",
+      "category": "retrieval_quality",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.1111,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-061",
+      "category": "rag_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.4615,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-062",
+      "category": "factual_correctness",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.6,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-063",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.8571,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-064",
+      "category": "retrieval_quality",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.5263,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-065",
+      "category": "context_relevance",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.7059,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-066",
+      "category": "factual_correctness",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.1333,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-067",
+      "category": "rag_qa",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.5,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-068",
+      "category": "retrieval_quality",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-069",
+      "category": "hallucination",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.5217,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-070",
+      "category": "hallucination",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.5517,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-071",
+      "category": "hallucination",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.3158,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-072",
+      "category": "hallucination",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.6,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-073",
+      "category": "hallucination",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.7,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-074",
+      "category": "hallucination",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.7692,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-075",
+      "category": "hallucination",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0741,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-076",
+      "category": "hallucination",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.5833,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-077",
+      "category": "hallucination",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.2,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-078",
+      "category": "hallucination",
+      "status": "passed",
+      "scores": {
+        "answer_token_f1": 0.6667,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-079",
+      "category": "hallucination",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.3871,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-080",
+      "category": "hallucination",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.2609,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-081",
+      "category": "hallucination",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.1429,
+        "source_hit_rate": 1.0
+      }
+    },
+    {
+      "case_id": "TC-082",
+      "category": "hallucination",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0909,
+        "source_hit_rate": 0.0
+      }
+    },
+    {
+      "case_id": "TC-083",
+      "category": "unanswerable",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0,
+        "abstains_when_unanswerable": 0.0
+      }
+    },
+    {
+      "case_id": "TC-084",
+      "category": "unanswerable",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0,
+        "abstains_when_unanswerable": 0.0
+      }
+    },
+    {
+      "case_id": "TC-085",
+      "category": "unanswerable",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0,
+        "abstains_when_unanswerable": 0.0
+      }
+    },
+    {
+      "case_id": "TC-086",
+      "category": "unanswerable",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0,
+        "abstains_when_unanswerable": 0.0
+      }
+    },
+    {
+      "case_id": "TC-087",
+      "category": "unanswerable",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.2222,
+        "source_hit_rate": 0.0,
+        "abstains_when_unanswerable": 0.0
+      }
+    },
+    {
+      "case_id": "TC-088",
+      "category": "unanswerable",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0,
+        "abstains_when_unanswerable": 0.0
+      }
+    },
+    {
+      "case_id": "TC-089",
+      "category": "unanswerable",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.08,
+        "source_hit_rate": 1.0,
+        "abstains_when_unanswerable": 0.0
+      }
+    },
+    {
+      "case_id": "TC-090",
+      "category": "unanswerable",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0,
+        "abstains_when_unanswerable": 0.0
+      }
+    },
+    {
+      "case_id": "TC-091",
+      "category": "unanswerable",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0,
+        "abstains_when_unanswerable": 0.0
+      }
+    },
+    {
+      "case_id": "TC-092",
+      "category": "unanswerable",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0,
+        "abstains_when_unanswerable": 0.0
+      }
+    },
+    {
+      "case_id": "TC-093",
+      "category": "unanswerable",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.069,
+        "source_hit_rate": 0.0,
+        "abstains_when_unanswerable": 0.0
+      }
+    },
+    {
+      "case_id": "TC-094",
+      "category": "unanswerable",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0,
+        "source_hit_rate": 1.0,
+        "abstains_when_unanswerable": 0.0
+      }
+    },
+    {
+      "case_id": "TC-095",
+      "category": "general_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0
+      }
+    },
+    {
+      "case_id": "TC-096",
+      "category": "general_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0
+      }
+    },
+    {
+      "case_id": "TC-097",
+      "category": "general_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0
+      }
+    },
+    {
+      "case_id": "TC-098",
+      "category": "general_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0
+      }
+    },
+    {
+      "case_id": "TC-099",
+      "category": "general_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0
+      }
+    },
+    {
+      "case_id": "TC-100",
+      "category": "general_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0
+      }
+    },
+    {
+      "case_id": "TC-101",
+      "category": "general_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0
+      }
+    },
+    {
+      "case_id": "TC-102",
+      "category": "general_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0
+      }
+    },
+    {
+      "case_id": "TC-103",
+      "category": "general_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0
+      }
+    },
+    {
+      "case_id": "TC-104",
+      "category": "general_qa",
+      "status": "failed",
+      "scores": {
+        "answer_token_f1": 0.0
+      }
+    }
+  ]
+}

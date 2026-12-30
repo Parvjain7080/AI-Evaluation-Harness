@@ -1,0 +1,20 @@
+# python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+junit.xml
+
+# secrets and local state: never commit these
+.env
+.env.*
+!.env.example
+*.db
+.streamlit/secrets.toml
+
+# tool folders
+.deepeval/
+
+# generated reports (the examples/ folder keeps a few on purpose)
+reports/*
+!reports/.gitkeep

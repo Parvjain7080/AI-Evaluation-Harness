@@ -1,0 +1,6 @@
+# Optional. Only the ragas_answer_relevancy metric needs local embeddings.
+# Large download (pulls in torch). Python 3.12 is the safest choice; if pip cannot resolve this on a
+# newer Python, skip this file - every other metric works without it.
+-r requirements-eval.txt
+
+sentence-transformers>=3.0
